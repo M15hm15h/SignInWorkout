@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="SignInWorkout.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:SignInWorkout"
+    Title="MyNavigation">
+
+    <!--<ShellContent
+        Title="Welcome Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />-->
+
+
+    <!--<FlyoutItem>
+        <ShellContent
+            Title="Home"
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Icon="home.png"
+            Route="MainPage" />
+        <ShellContent
+            Title="First Page"
+            ContentTemplate="{DataTemplate local:FirstPage}"
+            Icon="clear_day.png"
+            Route="FirstPage" />
+        <ShellContent
+            Title="Second Page"
+            ContentTemplate="{DataTemplate local:SecondPage}"
+            Icon="outdoor_garden.png"
+            Route="SecondPage" />
+
+    </FlyoutItem>
+
+
+
+    <FlyoutItem Title="Home" Icon="home.png">
+        <ShellContent
+            Title="Home"
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="MainPage" />
+    </FlyoutItem>
+    <FlyoutItem Title="First Page" Icon="clear_day.png">
+        <ShellContent
+            Title="First Page"
+            ContentTemplate="{DataTemplate local:FirstPage}"
+            Route="FirstPage" />
+    </FlyoutItem>
+    <FlyoutItem Title="Second Page" Icon="outdoor_garden.png">
+        <ShellContent
+            Title="Second Page"
+            ContentTemplate="{DataTemplate local:SecondPage}"
+            Route="SecondPage" />
+    </FlyoutItem>
+
+    <TabBar>
+        <Tab Icon="home.png">
+            <ShellContent
+                Title="Home"
+                ContentTemplate="{DataTemplate local:MainPage}"
+                Icon="home.png"
+                Route="MainPage" />
+
+        </Tab>
+        <Tab Icon="clear_day.png">
+            <ShellContent
+                Title="First Page"
+                ContentTemplate="{DataTemplate local:FirstPage}"
+                Icon="clear_day.png"
+                Route="FirstPage" />
+
+        </Tab>
+        <Tab Icon="outdoor_garden.png">
+            <ShellContent
+                Title="Second Page"
+                ContentTemplate="{DataTemplate local:SecondPage}"
+                Icon="outdoor_garden.png"
+                Route="SecondPage" />
+        </Tab>
+    </TabBar>-->
+
+
+
+
+
+    <Shell.TitleView>
+        <HorizontalStackLayout>
+            <Button
+                Margin="5"
+                BackgroundColor="Wheat"
+                Command="{Binding LogoutCommand}"
+                FontFamily="MaterialIcons"
+                FontSize="24"
+                HorizontalOptions="Start"
+                Text="&#xe9ba;"
+                TextColor="Black" />
+            <!--  IsAdmin Option  -->
+            <Button
+                Margin="0,5,5,5"
+                BackgroundColor="Wheat"
+                FontFamily="MaterialIcons"
+                FontSize="24"
+                HorizontalOptions="Start"
+                IsVisible="{Binding IsAdmin}"
+                Text="&#xf02e;"
+                TextColor="Black" />
+        </HorizontalStackLayout>
+    </Shell.TitleView>
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="UsersListPage" />
+
+</Shell>

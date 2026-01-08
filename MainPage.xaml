@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="SignInWorkout.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+    <VerticalStackLayout Padding="30,0" Spacing="25">
+        <Image
+            Aspect="AspectFit"
+            HeightRequest="185"
+            SemanticProperties.Description="dot net bot in a hovercraft number nine"
+            Source="dotnet_bot.png" />
+        <Label
+            x:Name="TestLable"
+            FontSize="30"
+            Text="{Binding WelcomeText}" />
+        <Button
+            x:Name="TestButton"
+            HorizontalOptions="Fill"
+            SemanticProperties.Hint="Counts the number of times you click"
+            Text="Click me" />
+        <Slider Maximum="0" Minimum="1" />
+    </VerticalStackLayout>
+
+</ContentPage>
